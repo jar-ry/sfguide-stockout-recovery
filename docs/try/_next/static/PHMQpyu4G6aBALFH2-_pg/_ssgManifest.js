@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Freplenishment\u002Fbrand\u002F[brandName]","\u002Freplenishment\u002Fbrand\u002F[brandName]\u002Fsku\u002F[skuClass]","\u002Freplenishment\u002Fdemand\u002F[brand]\u002F[sku]","\u002Freplenishment\u002Fdemand\u002Fstore\u002F[storeName]","\u002Freplenishment\u002Fdifot\u002F[brand]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
